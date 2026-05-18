@@ -1,0 +1,161 @@
+---
+import Base from '@/layouts/Base.astro';
+---
+<Base title="Open a trade account">
+  <section class="bg-ink-900 text-white">
+    <div class="container-tight py-14">
+      <div class="eyebrow text-accent-500">For the trade</div>
+      <h1 class="text-4xl md:text-5xl font-display mt-2 max-w-2xl">
+        Open a trade account in five minutes.
+      </h1>
+      <p class="mt-4 text-timber-200 max-w-2xl">
+        Fill this in once. We'll have a counter card waiting and your prices set up by
+        the time you walk in. No paper forms, no waiting on the phone, no faxing.
+      </p>
+    </div>
+  </section>
+
+  <section class="container-tight py-12 grid lg:grid-cols-3 gap-10">
+    <form class="card bg-white p-7 lg:p-10 lg:col-span-2 space-y-7" id="trade-form" novalidate>
+      <fieldset>
+        <legend class="font-display text-xl mb-1">About you</legend>
+        <p class="text-sm text-ink-700/70 mb-5">Who'll be the named account holder?</p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <label class="block">
+            <span class="text-sm font-medium">First name</span>
+            <input required name="firstName" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+          </label>
+          <label class="block">
+            <span class="text-sm font-medium">Last name</span>
+            <input required name="lastName" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+          </label>
+          <label class="block">
+            <span class="text-sm font-medium">Mobile</span>
+            <input required name="mobile" type="tel" placeholder="07…" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+          </label>
+          <label class="block">
+            <span class="text-sm font-medium">Email</span>
+            <input required name="email" type="email" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend class="font-display text-xl mb-1">Your business</legend>
+        <p class="text-sm text-ink-700/70 mb-5">Limited company, sole trader or partnership — we welcome all.</p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <label class="block sm:col-span-2">
+            <span class="text-sm font-medium">Business name</span>
+            <input required name="business" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+          </label>
+          <label class="block">
+            <span class="text-sm font-medium">Business type</span>
+            <select name="type" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 bg-white">
+              <option>Limited company</option>
+              <option>Sole trader</option>
+              <option>Partnership</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label class="block">
+            <span class="text-sm font-medium">Trade</span>
+            <select name="trade" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 bg-white">
+              <option>Carpenter / joiner</option>
+              <option>Builder / contractor</option>
+              <option>Electrician</option>
+              <option>Plumber</option>
+              <option>Roofer</option>
+              <option>Decorator</option>
+              <option>Architect / specifier</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label class="block sm:col-span-2">
+            <span class="text-sm font-medium">Companies House number (if applicable)</span>
+            <input name="companies" placeholder="e.g. 01234567" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+            <span class="block text-xs text-ink-700/60 mt-1">We use this to look up your business and pre-fill the credit application.</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend class="font-display text-xl mb-1">Account type</legend>
+        <p class="text-sm text-ink-700/70 mb-5">Pick the one that fits how you want to pay.</p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <label class="block border border-ink-900/15 rounded-md p-4 cursor-pointer hover:border-accent-500 has-[:checked]:border-accent-500 has-[:checked]:bg-accent-500/5">
+            <input type="radio" name="accountType" value="cash" checked class="sr-only peer" />
+            <div class="font-semibold">Cash account</div>
+            <div class="text-sm text-ink-700/70 mt-1">Trade prices, pay at the counter or online. No credit check. Open instantly.</div>
+          </label>
+          <label class="block border border-ink-900/15 rounded-md p-4 cursor-pointer hover:border-accent-500 has-[:checked]:border-accent-500 has-[:checked]:bg-accent-500/5">
+            <input type="radio" name="accountType" value="credit" class="sr-only peer" />
+            <div class="font-semibold">Credit account</div>
+            <div class="text-sm text-ink-700/70 mt-1">Up to 30-day terms, subject to credit check. We'll come back within one working day.</div>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend class="font-display text-xl mb-1">Anyone else on the account?</legend>
+        <p class="text-sm text-ink-700/70 mb-5">Optional — add your foreman or anyone allowed to pick up on your behalf.</p>
+        <textarea name="authorised" rows="3" placeholder="e.g. Sam Brown – 07700 900 123" class="w-full rounded-md border border-ink-900/15 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-accent-500"></textarea>
+      </fieldset>
+
+      <label class="flex items-start gap-3 text-sm text-ink-700">
+        <input required type="checkbox" class="mt-1" />
+        <span>I confirm the details are correct and agree to the <a href="/terms" class="underline">trade account terms</a> and <a href="/privacy" class="underline">privacy notice</a>.</span>
+      </label>
+
+      <div class="flex flex-wrap gap-3 pt-2">
+        <button type="submit" class="btn-accent">Submit application →</button>
+        <a href="/" class="btn-ghost">Cancel</a>
+      </div>
+    </form>
+
+    <aside class="space-y-4">
+      <div class="card bg-white p-6">
+        <div class="eyebrow">What happens next</div>
+        <ol class="mt-3 space-y-3 text-sm">
+          <li class="flex gap-3"><span class="text-accent-600 font-bold">1.</span><span><b>Cash accounts</b> are activated straight away — you'll get a counter card by email.</span></li>
+          <li class="flex gap-3"><span class="text-accent-600 font-bold">2.</span><span><b>Credit accounts</b> get a quick credit check (usually under 24 hours).</span></li>
+          <li class="flex gap-3"><span class="text-accent-600 font-bold">3.</span><span>Walk into the yard, show your phone, start spending.</span></li>
+        </ol>
+      </div>
+      <div class="card bg-timber-900 text-timber-100 p-6">
+        <div class="font-display text-lg text-white">Prefer to do it in person?</div>
+        <p class="text-sm mt-2 text-timber-200">
+          Come into the yard with photo ID and a utility bill / business letterhead. We'll set
+          you up in five minutes flat.
+        </p>
+        <a href="/contact" class="inline-block mt-4 text-accent-500 font-semibold underline-offset-4 hover:underline">Get directions →</a>
+      </div>
+    </aside>
+  </section>
+
+  <!-- Inline success modal -->
+  <div id="trade-success" hidden class="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl p-8 max-w-md w-full text-center">
+      <div class="text-5xl">✅</div>
+      <h2 class="font-display text-2xl mt-3">Application received</h2>
+      <p class="text-ink-700 mt-2">
+        Thanks — we've got it. You'll have a confirmation in your inbox within the hour,
+        and a counter card waiting when you come down.
+      </p>
+      <button type="button" onclick="document.getElementById('trade-success').hidden = true;" class="btn-primary mt-6">Brilliant</button>
+    </div>
+  </div>
+
+  <script is:inline>
+    document.getElementById('trade-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const required = e.target.querySelectorAll('[required]');
+      let ok = true;
+      for (const r of required) {
+        if (!r.value || (r.type === 'checkbox' && !r.checked)) { ok = false; r.focus(); break; }
+      }
+      if (!ok) return;
+      document.getElementById('trade-success').hidden = false;
+      e.target.reset();
+    });
+  </script>
+</Base>

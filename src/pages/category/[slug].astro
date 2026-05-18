@@ -1,0 +1,60 @@
+---
+import Base from '@/layouts/Base.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import catalogue from '@/data/catalogue.json';
+
+export function getStaticPaths() {
+  return catalogue.categories.map((c) => ({
+    params: { slug: c.slug },
+    props: { category: c },
+  }));
+}
+
+const { category } = Astro.props;
+---
+<Base title={category.name}>
+  <section class="bg-white border-b border-ink-900/5">
+    <div class="container-tight py-8">
+      <nav class="text-sm text-ink-700/60 mb-3">
+        <a href="/" class="hover:underline">Home</a>
+        <span class="mx-2">›</span>
+        <a href="/categories" class="hover:underline">Departments</a>
+        <span class="mx-2">›</span>
+        <span class="text-ink-900">{category.name}</span>
+      </nav>
+      <div class="flex flex-col md:flex-row gap-6 items-start md:items-end justify-between">
+        <div>
+          <div class="eyebrow">Department</div>
+          <h1 class="text-3xl md:text-5xl font-display mt-1">{category.name}</h1>
+          <p class="mt-2 text-ink-700/80">
+            {category.products.length} products available at the yard today.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2 text-sm">
+          <button class="btn-ghost !py-2 !px-3">Sort: Most popular ▾</button>
+          <button class="btn-ghost !py-2 !px-3">In stock only</button>
+          <button class="btn-ghost !py-2 !px-3">Filter ▾</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container-tight py-10">
+    {category.products.length === 0 ? (
+      <div class="text-center py-20 text-ink-700/70">
+        Catalogue sync in progress — call the yard on <a href="tel:+442073261037" class="underline">020 7326 1037</a> and we'll tell you what we have.
+      </div>
+    ) : (
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+        {category.products.map((p) => (
+          <ProductCard
+            name={p.name}
+            slug={p.slug}
+            category={category.slug}
+            image={p.localImage}
+            price={p.price || undefined} />
+        ))}
+      </div>
+    )}
+  </section>
+</Base>

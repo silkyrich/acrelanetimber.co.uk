@@ -1,0 +1,62 @@
+---
+import { site } from '@/data/site';
+import catalogue from '@/data/catalogue.json';
+const cats = catalogue.categories.slice(0, 12);
+---
+<footer class="mt-20 bg-ink-900 text-timber-100">
+  <div class="container-tight py-14 grid gap-10 md:grid-cols-4">
+    <div class="md:col-span-2">
+      <div class="flex items-center gap-3">
+        <div class="bg-timber-50 rounded p-2">
+          <img src="/images/brand/logo.jpeg" alt="Acrelane Timber" class="h-10 w-auto object-contain" />
+        </div>
+        <div class="font-display text-xl text-white">Acrelane Timber</div>
+      </div>
+      <p class="mt-4 max-w-md text-timber-200">
+        Family-run independent timber merchant on Acre Lane. Specialist departments in
+        electrical, plumbing and bathrooms — staffed by people who actually know their trade.
+      </p>
+      <address class="mt-6 not-italic text-timber-100">
+        {site.address.line1}<br/>
+        {site.address.city} {site.address.postcode}<br/>
+        <a href={`tel:${site.phoneTel}`} class="hover:text-white underline-offset-4 hover:underline">{site.phone}</a><br/>
+        <a href={`mailto:${site.email}`} class="hover:text-white underline-offset-4 hover:underline">{site.email}</a>
+      </address>
+      <p class="mt-4 text-sm text-timber-300">
+        {site.hours.map((h) => (
+          <span class="block">{h.day}: {h.open}{h.close ? ` – ${h.close}` : ''}</span>
+        ))}
+      </p>
+    </div>
+
+    <div>
+      <h3 class="text-white font-display text-lg mb-3">Departments</h3>
+      <ul class="space-y-1.5 text-sm">
+        {cats.map((c) => (
+          <li><a class="hover:text-white" href={`/category/${c.slug}`}>{c.name}</a></li>
+        ))}
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="text-white font-display text-lg mb-3">For trade</h3>
+      <ul class="space-y-1.5 text-sm">
+        <li><a class="hover:text-white" href="/trade-account">Open a trade account</a></li>
+        <li><a class="hover:text-white" href="/click-and-collect">Click &amp; Collect</a></li>
+        <li><a class="hover:text-white" href="/delivery">Delivery &amp; areas</a></li>
+        <li><a class="hover:text-white" href="/contact">Contact the yard</a></li>
+        <li><a class="hover:text-white" href="/about">About us</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <div class="container-tight py-6 flex flex-col sm:flex-row gap-2 justify-between text-xs text-timber-300">
+      <div>© {new Date().getFullYear()} Acrelane Timber Ltd. Company information shown for prototype purposes.</div>
+      <div class="flex gap-4">
+        <a href="/privacy" class="hover:text-white">Privacy</a>
+        <a href="/anti-slavery" class="hover:text-white">Anti-slavery policy</a>
+        <a href="/terms" class="hover:text-white">Terms</a>
+      </div>
+    </div>
+  </div>
+</footer>

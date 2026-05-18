@@ -1,0 +1,22 @@
+---
+import Base from '@/layouts/Base.astro';
+import CategoryTile from '@/components/CategoryTile.astro';
+import catalogue from '@/data/catalogue.json';
+
+const cats = catalogue.categories;
+---
+<Base title="All departments">
+  <section class="container-tight py-12">
+    <div class="eyebrow">Departments</div>
+    <h1 class="text-4xl md:text-5xl font-display mt-1">Everything the yard sells</h1>
+    <p class="mt-3 text-ink-700/80 max-w-2xl">
+      From a single 4×2 to a thousand metres of cable. {cats.length} departments, all
+      stocked at the Acre Lane yard.
+    </p>
+    <div class="mt-8 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+      {cats.map((c) => (
+        <CategoryTile name={c.name} slug={c.slug} image={c.image} count={c.products.length} />
+      ))}
+    </div>
+  </section>
+</Base>
