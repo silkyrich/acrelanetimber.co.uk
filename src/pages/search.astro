@@ -1,0 +1,41 @@
+---
+import Base from '@/layouts/Base.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import catalogue from '@/data/catalogue.json';
+
+const q = (Astro.url.searchParams.get('q') || '').toLowerCase().trim();
+const all = catalogue.categories.flatMap(c =>
+  c.products.map(p => ({ ...p, categoryName: c.name }))
+);
+const results = q
+  ? all.filter(p => p.name.toLowerCase().includes(q) || p.category.includes(q))
+  : [];
+---
+<Base title={q ? `Search: ${q}` : 'Search'}>
+  <section class="container-tight py-10">
+    <form action="/search" class="flex max-w-2xl mb-6">
+      <input name="q" type="search" value={q} placeholder="Search the yard…"
+        class="flex-1 rounded-l-md border border-ink-900/15 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+      <button class="bg-ink-900 text-white px-6 rounded-r-md font-semibold">Search</button>
+    </form>
+    {q ? (
+      <>
+        <h1 class="text-2xl font-display mb-4">
+          {results.length} {results.length === 1 ? 'result' : 'results'} for "{q}"
+        </h1>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+          {results.map((p) => (
+            <ProductCard name={p.name} slug={p.slug} category={p.category} image={p.localImage} price={p.price || undefined} />
+          ))}
+        </div>
+        {results.length === 0 && (
+          <div class="card bg-white p-8 text-center text-ink-700/80">
+            We probably have it — the prototype only lists {all.length} products. Ring the yard on <a class="underline" href="tel:+442073261037">020 7326 1037</a>.
+          </div>
+        )}
+      </>
+    ) : (
+      <p class="text-ink-700/80">Type something into the search box. We're a yard — we probably stock it.</p>
+    )}
+  </section>
+</Base>

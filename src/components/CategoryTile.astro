@@ -1,0 +1,27 @@
+---
+interface Props {
+  name: string;
+  slug: string;
+  image: string;
+  count?: number;
+}
+const { name, slug, image, count } = Astro.props;
+---
+<a href={`/category/${slug}`} class="card group block relative">
+  <div class="aspect-[4/3] overflow-hidden bg-timber-100">
+    <img
+      src={image}
+      alt={name}
+      loading="lazy"
+      class="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500" />
+  </div>
+  <div class="p-4 flex items-center justify-between gap-2">
+    <div>
+      <div class="font-display text-lg leading-tight">{name}</div>
+      {count !== undefined && (
+        <div class="text-xs text-ink-700/70 mt-0.5">{count} {count === 1 ? 'product' : 'products'} in stock</div>
+      )}
+    </div>
+    <svg class="text-ink-700 group-hover:translate-x-0.5 transition" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M13 5l7 7-7 7"/></svg>
+  </div>
+</a>

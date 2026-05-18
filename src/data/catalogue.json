@@ -1,0 +1,1241 @@
+{
+  "scrapedAt": "2026-05-18T16:07:11.714Z",
+  "source": "https://acrelanetimber.co.uk",
+  "categories": [
+    {
+      "slug": "timber",
+      "name": "Timber",
+      "image": "/images/categories/timber.jpeg",
+      "url": "/timber",
+      "products": [
+        {
+          "url": "/square-spindle-tanalised-36",
+          "name": "Square Spindle Tanalised  36\"",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006694_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/timber__square-spindle-tanalised-36.jpeg",
+          "slug": "square-spindle-tanalised-36",
+          "category": "timber"
+        },
+        {
+          "url": "/12x25-par-softwoodus-joinery",
+          "name": "12x25  PAR SoftwoodU/S Joinery",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005293_12x25-par-softwoodus-joinery_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/timber__12x25-par-softwoodu-s-joinery.jpeg",
+          "slug": "12x25-par-softwoodu-s-joinery",
+          "category": "timber"
+        },
+        {
+          "url": "/14x45-fs-victorian-sw-panel-mould-altpm2",
+          "name": "14x45 f/s Victorian S/w Panel Mould ALT/PM2",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005004_14x45-fs-victorian-sw-panel-mould-altpm2_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/timber__14x45-f-s-victorian-s-w-panel-mould-alt-pm2.jpeg",
+          "slug": "14x45-f-s-victorian-s-w-panel-mould-alt-pm2",
+          "category": "timber"
+        },
+        {
+          "url": "/19x144-fs-victorian-cornice-altc1",
+          "name": "19x144 F/S Victorian Cornice ALT/C1",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005795_19x144-fs-victorian-cornice-altc1_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/timber__19x144-f-s-victorian-cornice-alt-c1.jpeg",
+          "slug": "19x144-f-s-victorian-cornice-alt-c1",
+          "category": "timber"
+        },
+        {
+          "url": "/19x150-tgv-matching",
+          "name": "19x150 Tgv Matching",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005314_19x150-tgv-matching_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/timber__19x150-tgv-matching.jpeg",
+          "slug": "19x150-tgv-matching",
+          "category": "timber"
+        },
+        {
+          "url": "/21x218-fs-victorian-sw-skirting-altsk1",
+          "name": "21x218 F/S Victorian S/W Skirting ALT/SK1",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005024_21x218-fs-victorian-sw-skirting-altsk1_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/timber__21x218-f-s-victorian-s-w-skirting-alt-sk1.jpeg",
+          "slug": "21x218-f-s-victorian-s-w-skirting-alt-sk1",
+          "category": "timber"
+        },
+        {
+          "url": "/21x70-fs-victorian-fluted-architrave-altfl2",
+          "name": "21x70 F/S Victorian Fluted Architrave ALT/FL2",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005016_21x70-fs-victorian-fluted-architrave-altfl2_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/timber__21x70-f-s-victorian-fluted-architrave-alt-fl2.jpeg",
+          "slug": "21x70-f-s-victorian-fluted-architrave-alt-fl2",
+          "category": "timber"
+        },
+        {
+          "url": "/25x194-nosed-tongued-windowboard-primed-mdf",
+          "name": "25x194 Nosed & Tongued WindowBoard Primed MDF",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006278_25x194-nosed-tongued-windowboard-primed-mdf_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/timber__25x194-nosed-tongued-windowboard-primed-mdf.jpeg",
+          "slug": "25x194-nosed-tongued-windowboard-primed-mdf",
+          "category": "timber"
+        }
+      ]
+    },
+    {
+      "slug": "sheet-materials",
+      "name": "Sheet Materials",
+      "image": "/images/categories/sheet-materials.jpeg",
+      "url": "/sheet-materials",
+      "products": [
+        {
+          "url": "/1220x2440-6mm-mdf",
+          "name": "1220x2440   6mm MDF",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005204_1220x2440-6mm-mdf_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sheet-materials__1220x2440-6mm-mdf.jpeg",
+          "slug": "1220x2440-6mm-mdf",
+          "category": "sheet-materials"
+        },
+        {
+          "url": "/1220x2440-11mm-sterlingosb3-structual-grade",
+          "name": "1220x2440  11mm SterlingOSB3 STRUCTUAL GRADE",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005194_1220x2440-11mm-sterlingosb3-structual-grade_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sheet-materials__1220x2440-11mm-sterlingosb3-structual-grade.jpeg",
+          "slug": "1220x2440-11mm-sterlingosb3-structual-grade",
+          "category": "sheet-materials"
+        },
+        {
+          "url": "/1220x2440-5mm-long-bendbendy-plywood",
+          "name": "1220x2440 5mm Long bendBENDY PLYWOOD",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005424_1220x2440-5mm-long-bendbendy-plywood_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sheet-materials__1220x2440-5mm-long-bendbendy-plywood.jpeg",
+          "slug": "1220x2440-5mm-long-bendbendy-plywood",
+          "category": "sheet-materials"
+        },
+        {
+          "url": "/2950x300mm-18mm-121pine-laminated-panels",
+          "name": "2400x300mm  18mm [12.1\"]Pine Laminated Panels",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006598_2400x300mm-18mm-121pine-laminated-panels_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sheet-materials__2400x300mm-18mm-12-1-pine-laminated-panels.jpeg",
+          "slug": "2400x300mm-18mm-12-1-pine-laminated-panels",
+          "category": "sheet-materials"
+        },
+        {
+          "url": "/900x1800-125mm-knauf-vapour-boardknauf-plasterboard",
+          "name": "900x1800  12.5mm Knauf VAPOUR BoardKnauf-Plasterboard",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005399_900x1800-125mm-knauf-vapour-boardknauf-plasterboard_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sheet-materials__900x1800-12-5mm-knauf-vapour-boardknauf-plasterboard.jpeg",
+          "slug": "900x1800-12-5mm-knauf-vapour-boardknauf-plasterboard",
+          "category": "sheet-materials"
+        },
+        {
+          "url": "/1200x2400-125mm-knauf-vapour-boardknauf-plasterboard",
+          "name": "1200x2400  12.5mm Knauf VAPOUR BoardKnauf-Plasterboard",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005400_1200x2400-125mm-knauf-vapour-boardknauf-plasterboard_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sheet-materials__1200x2400-12-5mm-knauf-vapour-boardknauf-plasterboard.jpeg",
+          "slug": "1200x2400-12-5mm-knauf-vapour-boardknauf-plasterboard",
+          "category": "sheet-materials"
+        },
+        {
+          "url": "/1220x2440-9mm-mdf",
+          "name": "1220x2440   9mm MDF",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005185_1220x2440-9mm-mdf_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sheet-materials__1220x2440-9mm-mdf.jpeg",
+          "slug": "1220x2440-9mm-mdf",
+          "category": "sheet-materials"
+        },
+        {
+          "url": "/1220x2440-18mm-sterlingosb3-structual-grade",
+          "name": "1220x2440  18mm SterlingOSB3 STRUCTUAL GRADE",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005195_1220x2440-18mm-sterlingosb3-structual-grade_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sheet-materials__1220x2440-18mm-sterlingosb3-structual-grade.jpeg",
+          "slug": "1220x2440-18mm-sterlingosb3-structual-grade",
+          "category": "sheet-materials"
+        }
+      ]
+    },
+    {
+      "slug": "flooring",
+      "name": "Flooring",
+      "image": "/images/categories/flooring.jpeg",
+      "url": "/flooring",
+      "products": [
+        {
+          "url": "/600x2400-18mm-tg-chipboard-p5moisture-resistant-v313en3121-7",
+          "name": "600x2400  18mm T&G Chipboard P5Moisture Resistant V313EN3121-7",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005202_600x2400-18mm-tg-chipboard-p5moisture-resistant-v313en3121-7_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flooring__600x2400-18mm-t-g-chipboard-p5moisture-resistant-v313en3121-.jpeg",
+          "slug": "600x2400-18mm-t-g-chipboard-p5moisture-resistant-v313en3121-",
+          "category": "flooring"
+        },
+        {
+          "url": "/600x2400-22mm-tg-chipboard-p5moisture-resistant-v313en3121-7",
+          "name": "600x2400  22mm T&G Chipboard P5Moisture Resistant V313EN3121-7",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005203_600x2400-22mm-tg-chipboard-p5moisture-resistant-v313en3121-7_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flooring__600x2400-22mm-t-g-chipboard-p5moisture-resistant-v313en3121-.jpeg",
+          "slug": "600x2400-22mm-t-g-chipboard-p5moisture-resistant-v313en3121-",
+          "category": "flooring"
+        },
+        {
+          "url": "/590x2400-18mm-sterling-tgosb3-structual-grade-2",
+          "name": "590x2400  18mm Sterling T&GOSB3 STRUCTUAL GRADE",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005207_590x2400-18mm-sterling-tgosb3-structual-grade_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flooring__590x2400-18mm-sterling-t-gosb3-structual-grade.jpeg",
+          "slug": "590x2400-18mm-sterling-t-gosb3-structual-grade",
+          "category": "flooring"
+        },
+        {
+          "url": "/22x150-pe-flooringsaw-falling-whitewood",
+          "name": "22x150 PE FlooringSaw falling Whitewood",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005419_22x150-pe-flooringsaw-falling-whitewood_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flooring__22x150-pe-flooringsaw-falling-whitewood.jpeg",
+          "slug": "22x150-pe-flooringsaw-falling-whitewood",
+          "category": "flooring"
+        },
+        {
+          "url": "/22x150-tg-flooring",
+          "name": "22x150 T&G Flooring",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005420_22x150-tg-flooring_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flooring__22x150-t-g-flooring.jpeg",
+          "slug": "22x150-t-g-flooring",
+          "category": "flooring"
+        },
+        {
+          "url": "/fibreboard-insulation-underlay600x856x5mm-976m2-pk",
+          "name": "Fibreboard Insulation Underlay600X856X5MM (9.76.M2 PK)",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005550_fibreboard-insulation-underlay600x856x5mm-976m2-pk_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flooring__fibreboard-insulation-underlay600x856x5mm-9-76-m2-pk.jpeg",
+          "slug": "fibreboard-insulation-underlay600x856x5mm-9-76-m2-pk",
+          "category": "flooring"
+        },
+        {
+          "url": "/foam-underlay-basics-ul10-2mm-15sq-mt-roll",
+          "name": "Foam Underlay Basics UL10 2mm 15sq mt roll",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005549_foam-underlay-basics-ul10-2mm-15sq-mt-roll_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flooring__foam-underlay-basics-ul10-2mm-15sq-mt-roll.jpeg",
+          "slug": "foam-underlay-basics-ul10-2mm-15sq-mt-roll",
+          "category": "flooring"
+        },
+        {
+          "url": "/elka-laminate-scotia-to-match-laminate-floori24mtr-frosted-oak",
+          "name": "Elka Laminate Scotia To Match Laminate Floori2.4mtr Frosted Oak",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005559_elka-laminate-scotia-to-match-laminate-floori24mtr-frosted-oak_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flooring__elka-laminate-scotia-to-match-laminate-floori2-4mtr-frosted-.jpeg",
+          "slug": "elka-laminate-scotia-to-match-laminate-floori2-4mtr-frosted-",
+          "category": "flooring"
+        }
+      ]
+    },
+    {
+      "slug": "carcassing",
+      "name": "Carcassing",
+      "image": "/images/categories/carcassing.jpeg",
+      "url": "/carcassing",
+      "products": [
+        {
+          "url": "/50x50-0mm-tanalised-firrings",
+          "name": "50x50 - 0mm Tanalised Firrings",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005556_50x50-0mm-tanalised-firrings_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/carcassing__50x50-0mm-tanalised-firrings.jpeg",
+          "slug": "50x50-0mm-tanalised-firrings",
+          "category": "carcassing"
+        },
+        {
+          "url": "/50x75-0mm-tanalised-firrings",
+          "name": "50x75 - 0mm Tanalised Firrings",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005555_50x75-0mm-tanalised-firrings_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/carcassing__50x75-0mm-tanalised-firrings.jpeg",
+          "slug": "50x75-0mm-tanalised-firrings",
+          "category": "carcassing"
+        },
+        {
+          "url": "/50x100-0mm-tanalised-firrings",
+          "name": "50x100- 0mm Tanalised Firrings",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005557_50x100-0mm-tanalised-firrings_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/carcassing__50x100-0mm-tanalised-firrings.jpeg",
+          "slug": "50x100-0mm-tanalised-firrings",
+          "category": "carcassing"
+        },
+        {
+          "url": "/50x75-sawn-c16-swedish-qualityregularised-to-45x70",
+          "name": "50x75  Sawn C16 Swedish QualityRegularised to 45x70",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005793_50x75-sawn-c16-swedish-qualityregularised-to-45x70_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/carcassing__50x75-sawn-c16-swedish-qualityregularised-to-45x70.jpeg",
+          "slug": "50x75-sawn-c16-swedish-qualityregularised-to-45x70",
+          "category": "carcassing"
+        },
+        {
+          "url": "/50x50-sawn-treated-2",
+          "name": "50x50  Sawn treated",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005779_50x50-sawn-treated_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/carcassing__50x50-sawn-treated.jpeg",
+          "slug": "50x50-sawn-treated",
+          "category": "carcassing"
+        },
+        {
+          "url": "/25x100-sawn-tanalised-2",
+          "name": "25x100 Sawn Tanalised",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005781_25x100-sawn-tanalised_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/carcassing__25x100-sawn-tanalised.jpeg",
+          "slug": "25x100-sawn-tanalised",
+          "category": "carcassing"
+        },
+        {
+          "url": "/50x200-sawn-treated-c24regularised-to-45x-195",
+          "name": "50x200 Sawn Treated C24Regularised to 45x 195",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005789_50x200-sawn-treated-c24regularised-to-45x-195_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/carcassing__50x200-sawn-treated-c24regularised-to-45x-195.jpeg",
+          "slug": "50x200-sawn-treated-c24regularised-to-45x-195",
+          "category": "carcassing"
+        },
+        {
+          "url": "/50x200-sawn-treated-6mtr-lenghts-onlyregularised-to-45x195-c24-2",
+          "name": "50x200 Sawn Treated 6MTR LENGHTS ONLY********Regularised to 45x195 C24",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005791_50x200-sawn-treated-6mtr-lenghts-onlyregularised-to-45x195-c24_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/carcassing__50x200-sawn-treated-6mtr-lenghts-only-regularised-to-45x195-.jpeg",
+          "slug": "50x200-sawn-treated-6mtr-lenghts-only-regularised-to-45x195-",
+          "category": "carcassing"
+        }
+      ]
+    },
+    {
+      "slug": "fencing-and-decking",
+      "name": "Fencing & Decking",
+      "image": "/images/categories/fencing-and-decking.jpeg",
+      "url": "/fencing",
+      "products": [
+        {
+          "url": "/ex-75x75-arris-rail-10ft-brown",
+          "name": "Ex 75x75 Arris Rail       10ft Brown",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005562_ex-75x75-arris-rail-10ft-brown_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/fencing-amp-decking__ex-75x75-arris-rail-10ft-brown.jpeg",
+          "slug": "ex-75x75-arris-rail-10ft-brown",
+          "category": "fencing-and-decking"
+        },
+        {
+          "url": "/50x50-arris-rail",
+          "name": "50x50 Arris Rail",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005563_50x50-arris-rail_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/fencing-amp-decking__50x50-arris-rail.jpeg",
+          "slug": "50x50-arris-rail",
+          "category": "fencing-and-decking"
+        },
+        {
+          "url": "/100mm-featheredge-6ft-brown",
+          "name": "100mm Featheredge          6ft Brown",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005564_100mm-featheredge-6ft-brown_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/fencing-amp-decking__100mm-featheredge-6ft-brown.jpeg",
+          "slug": "100mm-featheredge-6ft-brown",
+          "category": "fencing-and-decking"
+        },
+        {
+          "url": "/150mm-featheredge-6ft-brown",
+          "name": "150mm Featheredge          6ft Brown",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005565_150mm-featheredge-6ft-brown_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/fencing-amp-decking__150mm-featheredge-6ft-brown.jpeg",
+          "slug": "150mm-featheredge-6ft-brown",
+          "category": "fencing-and-decking"
+        },
+        {
+          "url": "/75x75-timber-posts-6ft-brown",
+          "name": "75x75 Timber Posts         6ft Brown",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005551_75x75-timber-posts-6ft-brown_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/fencing-amp-decking__75x75-timber-posts-6ft-brown.jpeg",
+          "slug": "75x75-timber-posts-6ft-brown",
+          "category": "fencing-and-decking"
+        },
+        {
+          "url": "/75x75-timber-posts-10ft-brown",
+          "name": "75x75 Timber Posts        10ft Brown",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005553_75x75-timber-posts-10ft-brown_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/fencing-amp-decking__75x75-timber-posts-10ft-brown.jpeg",
+          "slug": "75x75-timber-posts-10ft-brown",
+          "category": "fencing-and-decking"
+        },
+        {
+          "url": "/75x75-timber-posts-10ft-green",
+          "name": "75x75 Timber Posts        10ft Green",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005554_75x75-timber-posts-10ft-green_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/fencing-amp-decking__75x75-timber-posts-10ft-green.jpeg",
+          "slug": "75x75-timber-posts-10ft-green",
+          "category": "fencing-and-decking"
+        },
+        {
+          "url": "/25x150-gravel-board-10ft-brown",
+          "name": "25x150 Gravel Board       10ft Brown",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005567_25x150-gravel-board-10ft-brown_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/fencing-amp-decking__25x150-gravel-board-10ft-brown.jpeg",
+          "slug": "25x150-gravel-board-10ft-brown",
+          "category": "fencing-and-decking"
+        }
+      ]
+    },
+    {
+      "slug": "flat-roofing-and-accessories",
+      "name": "Flat Roofing And Accessories",
+      "image": "/images/categories/flat-roofing-and-accessories.jpeg",
+      "url": "/flat-roofing-and-accessories",
+      "products": [
+        {
+          "url": "/590x2400-18mm-sterling-tgosb3-structual-grade-2",
+          "name": "590x2400  18mm Sterling T&GOSB3 STRUCTUAL GRADE",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005207_590x2400-18mm-sterling-tgosb3-structual-grade_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flat-roofing-and-accessories__590x2400-18mm-sterling-t-gosb3-structual-grade.jpeg",
+          "slug": "590x2400-18mm-sterling-t-gosb3-structual-grade",
+          "category": "flat-roofing-and-accessories"
+        },
+        {
+          "url": "/cromar-20kg-pro-25-grp-resin-2",
+          "name": "Cromar 20KG PRO 25 GRP RESIN",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007450_cromar-20kg-pro-25-grp-resin_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flat-roofing-and-accessories__cromar-20kg-pro-25-grp-resin.jpeg",
+          "slug": "cromar-20kg-pro-25-grp-resin",
+          "category": "flat-roofing-and-accessories"
+        },
+        {
+          "url": "/cromar-10kg-pro-25-grp-resin-2",
+          "name": "Cromar 10KG PRO 25 GRP RESIN",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007448_cromar-10kg-pro-25-grp-resin_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flat-roofing-and-accessories__cromar-10kg-pro-25-grp-resin.jpeg",
+          "slug": "cromar-10kg-pro-25-grp-resin",
+          "category": "flat-roofing-and-accessories"
+        },
+        {
+          "url": "/cromar-10kg-topcoat-dark-grey-fire-retardant-2",
+          "name": "Cromar 10KG TOPCOAT DARK GREY FIRE RETARDANT",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007451_cromar-10kg-topcoat-dark-grey-fire-retardant_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flat-roofing-and-accessories__cromar-10kg-topcoat-dark-grey-fire-retardant.jpeg",
+          "slug": "cromar-10kg-topcoat-dark-grey-fire-retardant",
+          "category": "flat-roofing-and-accessories"
+        },
+        {
+          "url": "/cromar-20kg-topcoat-dark-grey-fire-retardant-2",
+          "name": "Cromar 20KG TOPCOAT DARK GREY FIRE RETARDANT",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007452_cromar-20kg-topcoat-dark-grey-fire-retardant_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flat-roofing-and-accessories__cromar-20kg-topcoat-dark-grey-fire-retardant.jpeg",
+          "slug": "cromar-20kg-topcoat-dark-grey-fire-retardant",
+          "category": "flat-roofing-and-accessories"
+        },
+        {
+          "url": "/cromar-acetone-5ltr-2",
+          "name": "Cromar Acetone 5ltr",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007453_cromar-acetone-5ltr_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flat-roofing-and-accessories__cromar-acetone-5ltr.jpeg",
+          "slug": "cromar-acetone-5ltr",
+          "category": "flat-roofing-and-accessories"
+        },
+        {
+          "url": "/cromar-standard-drip-trim-3m-a200",
+          "name": "Cromar Standard Drip Trim 3m - A200",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007454_cromar-standard-drip-trim-3m-a200_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flat-roofing-and-accessories__cromar-standard-drip-trim-3m-a200.jpeg",
+          "slug": "cromar-standard-drip-trim-3m-a200",
+          "category": "flat-roofing-and-accessories"
+        },
+        {
+          "url": "/cromar-jointing-bandage-75mm-2",
+          "name": "Cromar Jointing Bandage 75mm",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007455_cromar-jointing-bandage-75mm_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/flat-roofing-and-accessories__cromar-jointing-bandage-75mm.jpeg",
+          "slug": "cromar-jointing-bandage-75mm",
+          "category": "flat-roofing-and-accessories"
+        }
+      ]
+    },
+    {
+      "slug": "metal-partition",
+      "name": "Metal Partition",
+      "image": "/images/categories/metal-partition.jpeg",
+      "url": "/metal-partition",
+      "products": [
+        {
+          "url": "/48s32x-055mm-c-studmetal-components",
+          "name": "48s32x 0.55mm C StudMetal Components",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005788_48s32x-055mm-c-studmetal-components_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/metal-partition__48s32x-0-55mm-c-studmetal-components.jpeg",
+          "slug": "48s32x-0-55mm-c-studmetal-components",
+          "category": "metal-partition"
+        },
+        {
+          "url": "/70s35x055mm-c-studmetal-components-2",
+          "name": "70s35x0.55mm C StudMetal Components",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005787_70s35x055mm-c-studmetal-components_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/metal-partition__70s35x0-55mm-c-studmetal-components.jpeg",
+          "slug": "70s35x0-55mm-c-studmetal-components",
+          "category": "metal-partition"
+        },
+        {
+          "url": "/50c25-x055mmstandard-channelmetal-components",
+          "name": "50c25 x0.55mmStandard ChannelMetal Components",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005784_50c25-x055mmstandard-channelmetal-components_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/metal-partition__50c25-x0-55mmstandard-channelmetal-components.jpeg",
+          "slug": "50c25-x0-55mmstandard-channelmetal-components",
+          "category": "metal-partition"
+        },
+        {
+          "url": "/72c25-x055mmstandard-channelmetal-components",
+          "name": "72c25 x0.55mmStandard ChannelMetal Components",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005783_72c25-x055mmstandard-channelmetal-components_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/metal-partition__72c25-x0-55mmstandard-channelmetal-components.jpeg",
+          "slug": "72c25-x0-55mmstandard-channelmetal-components",
+          "category": "metal-partition"
+        }
+      ]
+    },
+    {
+      "slug": "pir-insulation-board",
+      "name": "Pir Insulation Board",
+      "image": "/images/categories/pir-insulation-board.jpeg",
+      "url": "/pir-insulation-board",
+      "products": [
+        {
+          "url": "/1200x2400-25mm-celotexecotherm-pir-boardquinrectacellpitch-roof-insulation",
+          "name": "1200x2400  25mm PIR Insulation Board",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0008216_1200x2400-25mm-pir-insulation-board_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/pir-insulation-board__1200x2400-25mm-pir-insulation-board.jpeg",
+          "slug": "1200x2400-25mm-pir-insulation-board",
+          "category": "pir-insulation-board"
+        },
+        {
+          "url": "/1200x2440-100mm-ecothermiko-pir-boardquinrectacellpitch-roof-insulation",
+          "name": "1200x2440  100mm  PIR Insulation Board",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0008217_1200x2440-100mm-pir-insulation-board_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/pir-insulation-board__1200x2440-100mm-pir-insulation-board.jpeg",
+          "slug": "1200x2440-100mm-pir-insulation-board",
+          "category": "pir-insulation-board"
+        },
+        {
+          "url": "/1200x2440-120mm-ecothermiko-pir-boardquinrectacellpitch-roof-insulation",
+          "name": "1200x2440  120mm PIR Insulation Board",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0008218_1200x2440-120mm-pir-insulation-board_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/pir-insulation-board__1200x2440-120mm-pir-insulation-board.jpeg",
+          "slug": "1200x2440-120mm-pir-insulation-board",
+          "category": "pir-insulation-board"
+        },
+        {
+          "url": "/1200x2440-150mm-ecothermiko-pir-boardquinrectacellpitch-roof-insulation",
+          "name": "1200x2440  150mm PIR Insulation Board",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0008219_1200x2440-150mm-pir-insulation-board_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/pir-insulation-board__1200x2440-150mm-pir-insulation-board.jpeg",
+          "slug": "1200x2440-150mm-pir-insulation-board",
+          "category": "pir-insulation-board"
+        },
+        {
+          "url": "/1200x2440-50mm-ecothermiko-pir-boardquinrectacellpitch-roof-insulation",
+          "name": "1200x2440  50mm PIR Insulation Board",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0008220_1200x2440-50mm-pir-insulation-board_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/pir-insulation-board__1200x2440-50mm-pir-insulation-board.jpeg",
+          "slug": "1200x2440-50mm-pir-insulation-board",
+          "category": "pir-insulation-board"
+        },
+        {
+          "url": "/1200x2440-70mm-ecothermiko-pir-boardquinrectacellpitch-roof-insulation",
+          "name": "1200x2440  70mm PIR Insulation Board",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0008221_1200x2440-70mm-pir-insulation-board_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/pir-insulation-board__1200x2440-70mm-pir-insulation-board.jpeg",
+          "slug": "1200x2440-70mm-pir-insulation-board",
+          "category": "pir-insulation-board"
+        },
+        {
+          "url": "/1200x2440-90mm-ecothermiko-pir-boardquinrectacellpitch-roof-insulation",
+          "name": "1200x2440  90mm PIR Insulation Board",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0008222_1200x2440-90mm-pir-insulation-board_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/pir-insulation-board__1200x2440-90mm-pir-insulation-board.jpeg",
+          "slug": "1200x2440-90mm-pir-insulation-board",
+          "category": "pir-insulation-board"
+        }
+      ]
+    },
+    {
+      "slug": "tile-backerboard",
+      "name": "Tile Backerboard",
+      "image": "/images/categories/tile-backerboard.jpeg",
+      "url": "/tile-backerboard",
+      "products": [
+        {
+          "url": "/800x1200-6mm-hardibackerboard-500-tile-backing",
+          "name": "800x1200 6mm HARDIBACKERBOARD 500 TILE BACKING",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005136_800x1200-6mm-hardibackerboard-500-tile-backing_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/tile-backerboard__800x1200-6mm-hardibackerboard-500-tile-backing.jpeg",
+          "slug": "800x1200-6mm-hardibackerboard-500-tile-backing",
+          "category": "tile-backerboard"
+        },
+        {
+          "url": "/hardibacker-fibertape50x15mtr-rolls",
+          "name": "HARDIBACKER FIBERTAPE50x15mtr Rolls",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005138_hardibacker-fibertape50x15mtr-rolls_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/tile-backerboard__hardibacker-fibertape50x15mtr-rolls.jpeg",
+          "slug": "hardibacker-fibertape50x15mtr-rolls",
+          "category": "tile-backerboard"
+        },
+        {
+          "url": "/800x1200-12mm-hardiebackercement-backer-board",
+          "name": "800x1200 12mm HardieBackerCement Backer Board",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005139_800x1200-12mm-hardiebackercement-backer-board_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/tile-backerboard__800x1200-12mm-hardiebackercement-backer-board.jpeg",
+          "slug": "800x1200-12mm-hardiebackercement-backer-board",
+          "category": "tile-backerboard"
+        },
+        {
+          "url": "/900x2400-125mm-aqua-panel",
+          "name": "900x2400 12.5mm Aqua Panel",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005140_900x2400-125mm-aqua-panel_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/tile-backerboard__900x2400-12-5mm-aqua-panel.jpeg",
+          "slug": "900x2400-12-5mm-aqua-panel",
+          "category": "tile-backerboard"
+        },
+        {
+          "url": "/1200x2400-12mm-sts-construction-board",
+          "name": "1200x2400  12mm  STS Construction Board",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007443_1200x2400-12mm-sts-construction-board_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/tile-backerboard__1200x2400-12mm-sts-construction-board.jpeg",
+          "slug": "1200x2400-12mm-sts-construction-board",
+          "category": "tile-backerboard"
+        },
+        {
+          "url": "/mega-stength-adhesive-310ml-sts",
+          "name": "Mega Stength Adhesive 310ml STS",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007446_mega-stength-adhesive-310ml-sts_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/tile-backerboard__mega-stength-adhesive-310ml-sts.jpeg",
+          "slug": "mega-stength-adhesive-310ml-sts",
+          "category": "tile-backerboard"
+        },
+        {
+          "url": "/38mm-no-more-ply-external-render-board-screws-sts-box-250",
+          "name": "38mm No More Ply External Render Board Screws STS (Box 250)",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007445_38mm-no-more-ply-external-render-board-screws-sts-box-250_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/tile-backerboard__38mm-no-more-ply-external-render-board-screws-sts-box-250.jpeg",
+          "slug": "38mm-no-more-ply-external-render-board-screws-sts-box-250",
+          "category": "tile-backerboard"
+        },
+        {
+          "url": "/38mm-fibre-cement-board-screws-sts-box-200",
+          "name": "38mm Fibre Cement Board Screws STS (Box 200)",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007444_38mm-fibre-cement-board-screws-sts-box-200_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/tile-backerboard__38mm-fibre-cement-board-screws-sts-box-200.jpeg",
+          "slug": "38mm-fibre-cement-board-screws-sts-box-200",
+          "category": "tile-backerboard"
+        }
+      ]
+    },
+    {
+      "slug": "millboard",
+      "name": "Millboard",
+      "image": "/images/categories/millboard.jpeg",
+      "url": "/millboard",
+      "products": [
+        {
+          "url": "/16x146-millboard-fascia-board-smoked-oak32m-lengthssmoked-oakdriftwoodmfn320d-2",
+          "name": "16X146 Millboard Fascia Board Smoked Oak3.2m LengthsSmoked Oak/DriftwoodMFN320D",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005121_16x146-millboard-fascia-board-smoked-oak32m-lengthssmoked-oakdriftwoodmfn320d_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/millboard__16x146-millboard-fascia-board-smoked-oak3-2m-lengthssmoked-o.jpeg",
+          "slug": "16x146-millboard-fascia-board-smoked-oak3-2m-lengthssmoked-o",
+          "category": "millboard"
+        },
+        {
+          "url": "/32x176-millboard-limed-oak-enhanced36m-lengthsmde176l",
+          "name": "32X176 Millboard Limed Oak Enhanced3.6m LengthsMDE176L",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005047_32x176-millboard-limed-oak-enhanced36m-lengthsmde176l_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/millboard__32x176-millboard-limed-oak-enhanced3-6m-lengthsmde176l.jpeg",
+          "slug": "32x176-millboard-limed-oak-enhanced3-6m-lengthsmde176l",
+          "category": "millboard"
+        },
+        {
+          "url": "/32x200-millboard-lasta-grip-coppered-oak36m-lengthsmdl200c",
+          "name": "32X200 Millboard Lasta-Grip Coppered Oak3.6m LengthsMDL200C",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005040_32x200-millboard-lasta-grip-coppered-oak36m-lengthsmdl200c_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/millboard__32x200-millboard-lasta-grip-coppered-oak3-6m-lengthsmdl200c.jpeg",
+          "slug": "32x200-millboard-lasta-grip-coppered-oak3-6m-lengthsmdl200c",
+          "category": "millboard"
+        },
+        {
+          "url": "/32x200-millboard-weathered-vintage36m-lengthsmdw200v",
+          "name": "32X200 Millboard Weathered Vintage3.6m LengthsMDW200V",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005058_32x200-millboard-weathered-vintage36m-lengthsmdw200v_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/millboard__32x200-millboard-weathered-vintage3-6m-lengthsmdw200v.jpeg",
+          "slug": "32x200-millboard-weathered-vintage3-6m-lengthsmdw200v",
+          "category": "millboard"
+        },
+        {
+          "url": "/33x50-millboard-bullnose-flexible-smoked-oak24m-lengthssmoked-oakdriftwoodmebf50d-2",
+          "name": "33X50 Millboard Bullnose Flexible Smoked Oak2.4m LengthsSmoked Oak/DriftwoodMEBF50D",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005108_33x50-millboard-bullnose-flexible-smoked-oak24m-lengthssmoked-oakdriftwoodmebf50d_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/millboard__33x50-millboard-bullnose-flexible-smoked-oak2-4m-lengthssmok.jpeg",
+          "slug": "33x50-millboard-bullnose-flexible-smoked-oak2-4m-lengthssmok",
+          "category": "millboard"
+        },
+        {
+          "url": "/500ml-millboard-touch-up-paint-smoked-oak",
+          "name": "500ml Millboard Touch Up Paint Smoked Oak",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005144_500ml-millboard-touch-up-paint-smoked-oak_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/millboard__500ml-millboard-touch-up-paint-smoked-oak.jpeg",
+          "slug": "500ml-millboard-touch-up-paint-smoked-oak",
+          "category": "millboard"
+        },
+        {
+          "url": "/duospan-51mm-joistk5168j3603600mm-68x51",
+          "name": "Duospan 51mm JoistK5168J3603600mm 68x51",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005150_duospan-51mm-joistk5168j3603600mm-68x51_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/millboard__duospan-51mm-joistk5168j3603600mm-68x51.jpeg",
+          "slug": "duospan-51mm-joistk5168j3603600mm-68x51",
+          "category": "millboard"
+        },
+        {
+          "url": "/millboard-fixings-45x60-durafixstainless-steel-screws-boxed-250-drive-bitft60p250-2",
+          "name": "Millboard Fixings 4.5x60 DurafixStainless Steel Screws Boxed 250 + Drive BitFT60P250",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005159_millboard-fixings-45x60-durafixstainless-steel-screws-boxed-250-drive-bitft60p250_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/millboard__millboard-fixings-4-5x60-durafixstainless-steel-screws-boxed.jpeg",
+          "slug": "millboard-fixings-4-5x60-durafixstainless-steel-screws-boxed",
+          "category": "millboard"
+        }
+      ]
+    },
+    {
+      "slug": "velux",
+      "name": "Velux",
+      "image": "/images/categories/velux.jpeg",
+      "url": "/velux",
+      "products": [
+        {
+          "url": "/velux-cabrio-roof-balcony-white-painted-78x252-including-flashings-for-slate-up-to-8mm-thickmk19-2",
+          "name": "Velux Cabrio Roof Balcony White Painted 78x252 Including flashings for slate up to 8mm thick.MK19",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005934_velux-cabrio-roof-balcony-white-painted-78x252-including-flashings-for-slate-up-to-8mm-thickmk19_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/velux__velux-cabrio-roof-balcony-white-painted-78x252-including-fla.jpeg",
+          "slug": "velux-cabrio-roof-balcony-white-painted-78x252-including-fla",
+          "category": "velux"
+        },
+        {
+          "url": "/velux-centre-pivot-3-in-1-roof-window-white-painted188x118-3-roof-window-sashes-in-a-single-frame-triple-glazedffkf06",
+          "name": "Velux Centre Pivot 3-IN-1 Roof Window White Painted188X118 3 ROOF WINDOW SASHES IN A SINGLE FRAME. TRIPLE GLAZED.FFKF06",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005865_velux-centre-pivot-3-in-1-roof-window-white-painted188x118-3-roof-window-sashes-in-a-single-frame-tr_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/velux__velux-centre-pivot-3-in-1-roof-window-white-painted188x118-3.jpeg",
+          "slug": "velux-centre-pivot-3-in-1-roof-window-white-painted188x118-3",
+          "category": "velux"
+        },
+        {
+          "url": "/velux-centre-pivot-roof-window-white-painted-integra-electric55x78-toughened-outer-pane-laminated-innerck02",
+          "name": "Velux Centre Pivot Roof Window White Painted INTEGRA ELECTRIC55x78 Toughened Outer Pane Laminated InnerCK02",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005859_velux-centre-pivot-roof-window-white-painted-integra-electric55x78-toughened-outer-pane-laminated-in_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/velux__velux-centre-pivot-roof-window-white-painted-integra-electri.jpeg",
+          "slug": "velux-centre-pivot-roof-window-white-painted-integra-electri",
+          "category": "velux"
+        },
+        {
+          "url": "/velux-centre-pivot-roof-window-white-painted114x118-toughened-outer-pane-laminated-innersk06-4",
+          "name": "Velux Centre Pivot Roof Window White Painted114x118 Toughened Outer Pane Laminated InnerSK06",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0000218_velux-centre-pivot-roof-window-white-painted114x118-toughened-outer-pane-laminated-innersk06_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/velux__velux-centre-pivot-roof-window-white-painted114x118-toughene.jpeg",
+          "slug": "velux-centre-pivot-roof-window-white-painted114x118-toughene",
+          "category": "velux"
+        },
+        {
+          "url": "/velux-combi-solutions-sloping-and-fixed-white-painted78x92-mk34",
+          "name": "Velux Combi Solutions Sloping and fixed white painted78x92 MK34",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005871_velux-combi-solutions-sloping-and-fixed-white-painted78x92-mk34_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/velux__velux-combi-solutions-sloping-and-fixed-white-painted78x92-m.jpeg",
+          "slug": "velux-combi-solutions-sloping-and-fixed-white-painted78x92-m",
+          "category": "velux"
+        },
+        {
+          "url": "/velux-dome-with-glazing-base-unitfixed-base-unit60x60060060",
+          "name": "Velux Dome with glazing base unitFixed base unit60x60060060",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005896_velux-dome-with-glazing-base-unitfixed-base-unit60x60060060_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/velux__velux-dome-with-glazing-base-unitfixed-base-unit60x60060060.jpeg",
+          "slug": "velux-dome-with-glazing-base-unitfixed-base-unit60x60060060",
+          "category": "velux"
+        },
+        {
+          "url": "/velux-flat-glass-rooflight-basefixed-base-unit-2-layer-glazing60x60060060",
+          "name": "Velux Flat Glass Rooflight BaseFixed base unit 2 layer glazing60x60060060",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005858_velux-flat-glass-rooflight-basefixed-base-unit-2-layer-glazing60x60060060_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/velux__velux-flat-glass-rooflight-basefixed-base-unit-2-layer-glazi.jpeg",
+          "slug": "velux-flat-glass-rooflight-basefixed-base-unit-2-layer-glazi",
+          "category": "velux"
+        },
+        {
+          "url": "/velux-integra-electric-top-hung-roof-window-white-polyurethane-66x118-electric-outward-opening-roof-windowfk06-2",
+          "name": "Velux Integra Electric top-hung Roof Window White Polyurethane 66X118 Electric Outward-opening roof windowFK06",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005961_velux-integra-electric-top-hung-roof-window-white-polyurethane-66x118-electric-outward-opening-roof-_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/velux__velux-integra-electric-top-hung-roof-window-white-polyuretha.jpeg",
+          "slug": "velux-integra-electric-top-hung-roof-window-white-polyuretha",
+          "category": "velux"
+        }
+      ]
+    },
+    {
+      "slug": "doors",
+      "name": "Doors",
+      "image": "/images/categories/doors.jpeg",
+      "url": "/doors-accessories",
+      "products": [
+        {
+          "url": "/dowelled-2xg-clear-glass-double-glazed1981-x-762-x-44mm-30",
+          "name": "Dowelled 2XG Clear Glass (Double Glazed)\r\n1981 x 762 x 44mm (30\")",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0003358_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/doors__dowelled-2xg-clear-glass-double-glazed-1981-x-762-x-44mm-30.jpeg",
+          "slug": "dowelled-2xg-clear-glass-double-glazed-1981-x-762-x-44mm-30",
+          "category": "doors"
+        },
+        {
+          "url": "/dowelled-2xg-clear-glass-double-glazed1981-x-838-x-44mm-33",
+          "name": "Dowelled 2XG Clear Glass (Double Glazed)\r\n1981 x 838 x 44mm (33\")",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0003359_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/doors__dowelled-2xg-clear-glass-double-glazed-1981-x-838-x-44mm-33.jpeg",
+          "slug": "dowelled-2xg-clear-glass-double-glazed-1981-x-838-x-44mm-33",
+          "category": "doors"
+        },
+        {
+          "url": "/dowelled-2xg-clear-glass-double-glazed2032-x-813-x-44mm-32",
+          "name": "Dowelled 2XG Clear Glass (Double Glazed)\r\n2032 x 813 x 44mm (32\")",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0003360_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/doors__dowelled-2xg-clear-glass-double-glazed-2032-x-813-x-44mm-32.jpeg",
+          "slug": "dowelled-2xg-clear-glass-double-glazed-2032-x-813-x-44mm-32",
+          "category": "doors"
+        },
+        {
+          "url": "/dowelled-carolina-clear-glass-single-glazed1981-x-762-x-44mm-30",
+          "name": "Dowelled Carolina Clear Glass (Single Glazed)\r\n1981 x 762 x 44mm (30\")",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0003361_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/doors__dowelled-carolina-clear-glass-single-glazed-1981-x-762-x-44m.jpeg",
+          "slug": "dowelled-carolina-clear-glass-single-glazed-1981-x-762-x-44m",
+          "category": "doors"
+        },
+        {
+          "url": "/dowelled-carolina-clear-glass-single-glazed1981-x-838-x-44mm-33",
+          "name": "Dowelled Carolina Clear Glass (Single Glazed)\r\n1981 x 838 x 44mm (33\")",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0003362_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/doors__dowelled-carolina-clear-glass-single-glazed-1981-x-838-x-44m.jpeg",
+          "slug": "dowelled-carolina-clear-glass-single-glazed-1981-x-838-x-44m",
+          "category": "doors"
+        },
+        {
+          "url": "/dowelled-carolina-clear-glass-single-glazed2032-x-813-x-44mm-32",
+          "name": "Dowelled Carolina Clear Glass (Single Glazed)\r\n2032 x 813 x 44mm (32\")",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0003363_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/doors__dowelled-carolina-clear-glass-single-glazed-2032-x-813-x-44m.jpeg",
+          "slug": "dowelled-carolina-clear-glass-single-glazed-2032-x-813-x-44m",
+          "category": "doors"
+        },
+        {
+          "url": "/dowelled-malton-obscure-glass-double-glazed1981-x-762-x-44mm-30",
+          "name": "Dowelled Malton Obscure Glass (Double Glazed)\r\n1981 x 762 x 44mm (30\")",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0003364_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/doors__dowelled-malton-obscure-glass-double-glazed-1981-x-762-x-44m.jpeg",
+          "slug": "dowelled-malton-obscure-glass-double-glazed-1981-x-762-x-44m",
+          "category": "doors"
+        },
+        {
+          "url": "/dowelled-malton-obscure-glass-double-glazed1981-x-838-x-44mm-33",
+          "name": "Dowelled Malton Obscure Glass (Double Glazed)\r\n1981 x 838 x 44mm (33\")",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0003365_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/doors__dowelled-malton-obscure-glass-double-glazed-1981-x-838-x-44m.jpeg",
+          "slug": "dowelled-malton-obscure-glass-double-glazed-1981-x-838-x-44m",
+          "category": "doors"
+        }
+      ]
+    },
+    {
+      "slug": "sash-weights",
+      "name": "Sash Weights",
+      "image": "/images/categories/sash-weights.jpeg",
+      "url": "/sash-weights",
+      "products": [
+        {
+          "url": "/12lb-make-up-sashweight-2",
+          "name": "1/2lb Make Up Sashweight",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005215_12lb-make-up-sashweight_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sash-weights__1-2lb-make-up-sashweight.jpeg",
+          "slug": "1-2lb-make-up-sashweight",
+          "category": "sash-weights"
+        },
+        {
+          "url": "/1lb-make-up-sashweight-045kg",
+          "name": "1lb Make Up Sashweight 0.45kg",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005214_1lb-make-up-sashweight-045kg_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sash-weights__1lb-make-up-sashweight-0-45kg.jpeg",
+          "slug": "1lb-make-up-sashweight-0-45kg",
+          "category": "sash-weights"
+        },
+        {
+          "url": "/2lb-make-up-sashweight-091kg",
+          "name": "2lb Make Up Sashweight 0.91kg",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005213_2lb-make-up-sashweight-091kg_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sash-weights__2lb-make-up-sashweight-0-91kg.jpeg",
+          "slug": "2lb-make-up-sashweight-0-91kg",
+          "category": "sash-weights"
+        },
+        {
+          "url": "/6lb-sashweight",
+          "name": "6lb Sashweight",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005216_6lb-sashweight_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sash-weights__6lb-sashweight.jpeg",
+          "slug": "6lb-sashweight",
+          "category": "sash-weights"
+        },
+        {
+          "url": "/8lb-sashweight-363kg",
+          "name": "8lb Sashweight 3.63kg",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005217_8lb-sashweight-363kg_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sash-weights__8lb-sashweight-3-63kg.jpeg",
+          "slug": "8lb-sashweight-3-63kg",
+          "category": "sash-weights"
+        },
+        {
+          "url": "/10lb-sashweight-454kg",
+          "name": "10lb Sashweight 4.54kg",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005218_10lb-sashweight-454kg_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sash-weights__10lb-sashweight-4-54kg.jpeg",
+          "slug": "10lb-sashweight-4-54kg",
+          "category": "sash-weights"
+        },
+        {
+          "url": "/12lb-sashweight-544kg",
+          "name": "12lb Sashweight 5.44kg",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005219_12lb-sashweight-544kg_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sash-weights__12lb-sashweight-5-44kg.jpeg",
+          "slug": "12lb-sashweight-5-44kg",
+          "category": "sash-weights"
+        },
+        {
+          "url": "/14lb-sashweight-635kg",
+          "name": "14lb Sashweight 6.35kg",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005220_14lb-sashweight-635kg_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/sash-weights__14lb-sashweight-6-35kg.jpeg",
+          "slug": "14lb-sashweight-6-35kg",
+          "category": "sash-weights"
+        }
+      ]
+    },
+    {
+      "slug": "cabinet-furniture-fixings-and-hinges",
+      "name": "Cabinet Furniture Fixings And Hinges",
+      "image": "/images/categories/cabinet-furniture-fixings-and-hinges.jpeg",
+      "url": "/cabinet-furniture-fixings",
+      "products": [
+        {
+          "url": "/25mm-pine-cupboard-knobs31838",
+          "name": "25mm Pine  Cupboard Knobs\r\n31838",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006779_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/cabinet-furniture-fixings-and-hinges__25mm-pine-cupboard-knobs-31838.jpeg",
+          "slug": "25mm-pine-cupboard-knobs-31838",
+          "category": "cabinet-furniture-fixings-and-hinges"
+        },
+        {
+          "url": "/30mm-pine-cupboard-knobs31839",
+          "name": "30mm Pine  Cupboard Knobs\r\n31839",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006780_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/cabinet-furniture-fixings-and-hinges__30mm-pine-cupboard-knobs-31839.jpeg",
+          "slug": "30mm-pine-cupboard-knobs-31839",
+          "category": "cabinet-furniture-fixings-and-hinges"
+        },
+        {
+          "url": "/40mm-pine-cupboard-knobs31840",
+          "name": "40mm Pine  Cupboard Knobs\r\n31840",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006782_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/cabinet-furniture-fixings-and-hinges__40mm-pine-cupboard-knobs-31840.jpeg",
+          "slug": "40mm-pine-cupboard-knobs-31840",
+          "category": "cabinet-furniture-fixings-and-hinges"
+        },
+        {
+          "url": "/45mm-pine-cupboard-knobs31841",
+          "name": "45mm Pine  Cupboard Knobs\r\n31841",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006781_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/cabinet-furniture-fixings-and-hinges__45mm-pine-cupboard-knobs-31841.jpeg",
+          "slug": "45mm-pine-cupboard-knobs-31841",
+          "category": "cabinet-furniture-fixings-and-hinges"
+        },
+        {
+          "url": "/50mm-pine-cupboard-knobs31842",
+          "name": "50mm Pine  Cupboard Knobs\r\n31842",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006783_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/cabinet-furniture-fixings-and-hinges__50mm-pine-cupboard-knobs-31842.jpeg",
+          "slug": "50mm-pine-cupboard-knobs-31842",
+          "category": "cabinet-furniture-fixings-and-hinges"
+        },
+        {
+          "url": "/ci-pull-handle-blk-152mm",
+          "name": "C.I Pull Handle BLK 152mm",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005664_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/cabinet-furniture-fixings-and-hinges__c-i-pull-handle-blk-152mm.jpeg",
+          "slug": "c-i-pull-handle-blk-152mm",
+          "category": "cabinet-furniture-fixings-and-hinges"
+        },
+        {
+          "url": "/credo-150kg-heavy-duty-cabinet-hinge",
+          "name": "Credo 150kg Heavy Duty Cabinet Hinge",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007281_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/cabinet-furniture-fixings-and-hinges__credo-150kg-heavy-duty-cabinet-hinge.jpeg",
+          "slug": "credo-150kg-heavy-duty-cabinet-hinge",
+          "category": "cabinet-furniture-fixings-and-hinges"
+        },
+        {
+          "url": "/credo-angled-cabinet-hinge-135deg-soft-closeclip-on",
+          "name": "CREDO Angled Cabinet Hinge 135deg Soft Close\r\nclip on",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006744_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/cabinet-furniture-fixings-and-hinges__credo-angled-cabinet-hinge-135deg-soft-close-clip-on.jpeg",
+          "slug": "credo-angled-cabinet-hinge-135deg-soft-close-clip-on",
+          "category": "cabinet-furniture-fixings-and-hinges"
+        }
+      ]
+    },
+    {
+      "slug": "architectural-ironmongery-and-furniture",
+      "name": "Architectural Ironmongery And Furniture",
+      "image": "/images/categories/architectural-ironmongery-and-furniture.jpeg",
+      "url": "/architectural-ironmongery-and-furniture",
+      "products": [
+        {
+          "url": "/100mm-light-steel-butt-hinges",
+          "name": "100mm Light Steel Butt Hinges",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007257_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/architectural-ironmongery-and-furniture__100mm-light-steel-butt-hinges.jpeg",
+          "slug": "100mm-light-steel-butt-hinges",
+          "category": "architectural-ironmongery-and-furniture"
+        },
+        {
+          "url": "/100mm-rising-butt-hinges-30732pleft-hand",
+          "name": "100mm Rising Butt Hinges 30732p\r\nLeft Hand",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006806_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/architectural-ironmongery-and-furniture__100mm-rising-butt-hinges-30732p-left-hand.jpeg",
+          "slug": "100mm-rising-butt-hinges-30732p-left-hand",
+          "category": "architectural-ironmongery-and-furniture"
+        },
+        {
+          "url": "/100mm-rising-butt-hinges-30733pright-hand",
+          "name": "100mm Rising Butt Hinges 30733p\r\nright Hand",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006805_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/architectural-ironmongery-and-furniture__100mm-rising-butt-hinges-30733p-right-hand.jpeg",
+          "slug": "100mm-rising-butt-hinges-30733p-right-hand",
+          "category": "architectural-ironmongery-and-furniture"
+        },
+        {
+          "url": "/100mm-tower-bolt-black-jappdj9302080351p",
+          "name": "100mm Tower Bolt Black Japp&#39;d\r\nJ93020\r\n80351p",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006948_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/architectural-ironmongery-and-furniture__100mm-tower-bolt-black-japp-39-d-j93020-80351p.jpeg",
+          "slug": "100mm-tower-bolt-black-japp-39-d-j93020-80351p",
+          "category": "architectural-ironmongery-and-furniture"
+        },
+        {
+          "url": "/102x76x3mm-ball-bearing-hinges-grade-13-pk2-pss",
+          "name": "102x76x3mm Ball Bearing Hinges GRADE 13. \r\nPK2 PSS",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006697_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/architectural-ironmongery-and-furniture__102x76x3mm-ball-bearing-hinges-grade-13-pk2-pss.jpeg",
+          "slug": "102x76x3mm-ball-bearing-hinges-grade-13-pk2-pss",
+          "category": "architectural-ironmongery-and-furniture"
+        },
+        {
+          "url": "/102x76x3mm-ball-bearing-hinges-grade-13pk3-pss-pk853",
+          "name": "102x76x3mm Ball Bearing Hinges GRADE 13.\r\nPK3 PSS PK853",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005680_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/architectural-ironmongery-and-furniture__102x76x3mm-ball-bearing-hinges-grade-13-pk3-pss-pk853.jpeg",
+          "slug": "102x76x3mm-ball-bearing-hinges-grade-13-pk3-pss-pk853",
+          "category": "architectural-ironmongery-and-furniture"
+        },
+        {
+          "url": "/102x76x3mm-ball-bearing-hinges-grade-13sss-pk2",
+          "name": "102x76x3mm Ball Bearing Hinges GRADE 13.\r\nSSS PK2",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006698_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/architectural-ironmongery-and-furniture__102x76x3mm-ball-bearing-hinges-grade-13-sss-pk2.jpeg",
+          "slug": "102x76x3mm-ball-bearing-hinges-grade-13-sss-pk2",
+          "category": "architectural-ironmongery-and-furniture"
+        },
+        {
+          "url": "/125mm-tubular-mortice-latch-pre-packednickle-30303p",
+          "name": "125mm Tubular Mortice Latch pre-packed\r\nNickle 30303P",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007266_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/architectural-ironmongery-and-furniture__125mm-tubular-mortice-latch-pre-packed-nickle-30303p.jpeg",
+          "slug": "125mm-tubular-mortice-latch-pre-packed-nickle-30303p",
+          "category": "architectural-ironmongery-and-furniture"
+        }
+      ]
+    },
+    {
+      "slug": "restraint-straps-and-brackets",
+      "name": "Restraint Straps And Brackets",
+      "image": "/images/categories/restraint-straps-and-brackets.jpeg",
+      "url": "/building-fixings",
+      "products": [
+        {
+          "url": "/1000x25mm-light-duty-strap-bent-100mm",
+          "name": "1000x2.5mm  Light Duty Strap Bent @ 100mm",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0005135_1000x25mm-light-duty-strap-bent-100mm_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/restraint-straps-and-brackets__1000x2-5mm-light-duty-strap-bent-100mm.jpeg",
+          "slug": "1000x2-5mm-light-duty-strap-bent-100mm",
+          "category": "restraint-straps-and-brackets"
+        },
+        {
+          "url": "/1000x25mm-light-strap-straight",
+          "name": "1000x2.5mm Light Strap Straight",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006691_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/restraint-straps-and-brackets__1000x2-5mm-light-strap-straight.jpeg",
+          "slug": "1000x2-5mm-light-strap-straight",
+          "category": "restraint-straps-and-brackets"
+        },
+        {
+          "url": "/1000x5mm-heavy-strap-bent-100mm",
+          "name": "1000x5mm Heavy Strap Bent @ 100mm",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0003084_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/restraint-straps-and-brackets__1000x5mm-heavy-strap-bent-100mm.jpeg",
+          "slug": "1000x5mm-heavy-strap-bent-100mm",
+          "category": "restraint-straps-and-brackets"
+        },
+        {
+          "url": "/100mm-long-leg-jiffy-timber-joist-hanger",
+          "name": "100mm Long Leg Jiffy Timber Joist Hanger",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0007297_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/restraint-straps-and-brackets__100mm-long-leg-jiffy-timber-joist-hanger.jpeg",
+          "slug": "100mm-long-leg-jiffy-timber-joist-hanger",
+          "category": "restraint-straps-and-brackets"
+        },
+        {
+          "url": "/1200x25mm-light-strap-bent-100mm",
+          "name": "1200x2.5mm Light Strap Bent @ 100mm",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006695_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/restraint-straps-and-brackets__1200x2-5mm-light-strap-bent-100mm.jpeg",
+          "slug": "1200x2-5mm-light-strap-bent-100mm",
+          "category": "restraint-straps-and-brackets"
+        },
+        {
+          "url": "/1200x5mm-heavy-strap-bent-100mm",
+          "name": "1200x5mm Heavy Strap Bent @ 100mm",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0003085_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/restraint-straps-and-brackets__1200x5mm-heavy-strap-bent-100mm.jpeg",
+          "slug": "1200x5mm-heavy-strap-bent-100mm",
+          "category": "restraint-straps-and-brackets"
+        },
+        {
+          "url": "/150mm-jiffy-joist-hanger",
+          "name": "150mm Jiffy Joist Hanger",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006699_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/restraint-straps-and-brackets__150mm-jiffy-joist-hanger.jpeg",
+          "slug": "150mm-jiffy-joist-hanger",
+          "category": "restraint-straps-and-brackets"
+        },
+        {
+          "url": "/47mm-jiffy-joist-hanger",
+          "name": "47mm   Jiffy Joist Hanger",
+          "image": "https://acrelanetimber.co.uk/content/images/thumbs/0006813_300.jpeg",
+          "price": "",
+          "localImage": "/images/products/restraint-straps-and-brackets__47mm-jiffy-joist-hanger.jpeg",
+          "slug": "47mm-jiffy-joist-hanger",
+          "category": "restraint-straps-and-brackets"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+---
+import Base from '@/layouts/Base.astro';
+import { site } from '@/data/site';
+---
+<Base title="Contact">
+  <section class="container-tight py-12 grid md:grid-cols-2 gap-10">
+    <div>
+      <div class="eyebrow">Contact us</div>
+      <h1 class="text-4xl md:text-5xl font-display mt-2">Pop in. Or ring. Or message.</h1>
+      <div class="mt-6 space-y-3 text-ink-700">
+        <p><b>Address:</b> {site.address.line1}, {site.address.city} {site.address.postcode}</p>
+        <p><b>Phone:</b> <a class="underline" href={`tel:${site.phoneTel}`}>{site.phone}</a></p>
+        <p><b>Email:</b> <a class="underline" href={`mailto:${site.email}`}>{site.email}</a></p>
+        <p><b>Open:</b> {site.hours.map((h) => `${h.day} ${h.open}${h.close ? '–' + h.close : ''}`).join(' · ')}</p>
+      </div>
+      <div class="mt-6 card overflow-hidden">
+        <iframe src={site.mapEmbed} width="100%" height="280" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map"></iframe>
+      </div>
+    </div>
+    <form class="card bg-white p-7 space-y-4" id="contact-form" novalidate>
+      <h2 class="font-display text-2xl">Send the yard a message</h2>
+      <label class="block">
+        <span class="text-sm font-medium">Your name</span>
+        <input required name="name" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+      </label>
+      <label class="block">
+        <span class="text-sm font-medium">Email</span>
+        <input required type="email" name="email" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+      </label>
+      <label class="block">
+        <span class="text-sm font-medium">Message</span>
+        <textarea required name="message" rows="5" class="mt-1 w-full rounded-md border border-ink-900/15 px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-accent-500"></textarea>
+      </label>
+      <button class="btn-accent">Send message →</button>
+      <p id="contact-thanks" hidden class="text-sm text-green-700 font-medium">Thanks — we'll get back to you within one working day.</p>
+    </form>
+  </section>
+  <script is:inline>
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const req = e.target.querySelectorAll('[required]');
+      for (const r of req) if (!r.value) { r.focus(); return; }
+      document.getElementById('contact-thanks').hidden = false;
+      e.target.reset();
+    });
+  </script>
+</Base>

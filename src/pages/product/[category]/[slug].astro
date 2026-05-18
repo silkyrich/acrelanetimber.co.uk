@@ -1,0 +1,117 @@
+---
+import Base from '@/layouts/Base.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import catalogue from '@/data/catalogue.json';
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const c of catalogue.categories) {
+    for (const p of c.products) {
+      paths.push({
+        params: { category: c.slug, slug: p.slug },
+        props: { product: p, category: c },
+      });
+    }
+  }
+  return paths;
+}
+
+const { product, category } = Astro.props;
+const related = category.products.filter((p) => p.slug !== product.slug).slice(0, 4);
+---
+<Base title={product.name}>
+  <section class="bg-white border-b border-ink-900/5">
+    <div class="container-tight py-4">
+      <nav class="text-sm text-ink-700/60">
+        <a href="/" class="hover:underline">Home</a>
+        <span class="mx-2">›</span>
+        <a href="/categories" class="hover:underline">Departments</a>
+        <span class="mx-2">›</span>
+        <a href={`/category/${category.slug}`} class="hover:underline">{category.name}</a>
+        <span class="mx-2">›</span>
+        <span class="text-ink-900 line-clamp-1 inline-block max-w-[60ch] align-bottom">{product.name}</span>
+      </nav>
+    </div>
+  </section>
+
+  <section class="container-tight py-10 grid md:grid-cols-2 gap-10">
+    <div class="card bg-white p-4 md:p-8 flex items-center justify-center">
+      <img src={product.localImage} alt={product.name} class="max-h-[420px] w-auto object-contain" />
+    </div>
+    <div>
+      <div class="eyebrow">{category.name}</div>
+      <h1 class="text-3xl md:text-4xl font-display mt-1">{product.name}</h1>
+
+      <div class="mt-5 flex items-baseline gap-4">
+        {product.price ? (
+          <span class="font-display text-3xl">{product.price}</span>
+        ) : (
+          <span class="text-ink-700/80">
+            <a href="/trade-account" class="underline font-semibold">Log in or open a trade account</a> to see your price.
+          </span>
+        )}
+        {product.price && <span class="text-sm text-ink-700/60">ex. VAT</span>}
+      </div>
+
+      <ul class="mt-6 space-y-1.5 text-sm text-ink-700">
+        <li>✓ In stock at the yard</li>
+        <li>✓ Click &amp; Collect: ready in 30 minutes</li>
+        <li>✓ Local delivery available (kerbside)</li>
+      </ul>
+
+      <div class="mt-7 flex items-center gap-3">
+        <div class="flex items-center border border-ink-900/15 rounded-md">
+          <button class="px-3 py-3 text-lg" aria-label="Decrease quantity">−</button>
+          <input type="number" value="1" min="1" class="w-14 text-center bg-transparent focus:outline-none" />
+          <button class="px-3 py-3 text-lg" aria-label="Increase quantity">+</button>
+        </div>
+        <button class="btn-accent flex-1 md:flex-none md:px-8">Add to basket</button>
+        <button class="btn-ghost" aria-label="Save for later">♥</button>
+      </div>
+
+      <div class="mt-8 border-t border-ink-900/10 pt-6 grid grid-cols-2 gap-4 text-sm">
+        <div>
+          <div class="text-ink-700/70">SKU</div>
+          <div class="font-mono">{product.slug.toUpperCase().slice(0, 12)}</div>
+        </div>
+        <div>
+          <div class="text-ink-700/70">Department</div>
+          <div><a href={`/category/${category.slug}`} class="underline">{category.name}</a></div>
+        </div>
+      </div>
+
+      <details class="mt-6 border-t border-ink-900/10 pt-4">
+        <summary class="cursor-pointer font-semibold">Description</summary>
+        <p class="mt-3 text-ink-700 text-sm">
+          {product.name} — stocked at our Acre Lane yard. Pop in or ring for full specs,
+          quantity pricing, or to ask whether it'll do the job. We've got someone on the
+          counter who's actually used one.
+        </p>
+      </details>
+      <details class="border-t border-ink-900/10 pt-4">
+        <summary class="cursor-pointer font-semibold">Delivery &amp; collection</summary>
+        <p class="mt-3 text-ink-700 text-sm">
+          Click &amp; Collect orders are ready in 30 minutes during opening hours. Local
+          delivery is kerbside only — we can't access your site or home for liability
+          reasons. For larger orders, ring the yard to arrange.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  {related.length > 0 && (
+    <section class="container-tight pb-16">
+      <h2 class="text-2xl font-display mb-5">More in {category.name}</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+        {related.map((p) => (
+          <ProductCard
+            name={p.name}
+            slug={p.slug}
+            category={category.slug}
+            image={p.localImage}
+            price={p.price || undefined} />
+        ))}
+      </div>
+    </section>
+  )}
+</Base>

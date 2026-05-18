@@ -1,0 +1,204 @@
+---
+import Base from '@/layouts/Base.astro';
+import CategoryTile from '@/components/CategoryTile.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import { site } from '@/data/site';
+import catalogue from '@/data/catalogue.json';
+
+const featuredCategories = catalogue.categories.slice(0, 8);
+// Pick a handful of recognisable products for the "Yard favourites" rail
+const allProducts = catalogue.categories.flatMap(c =>
+  c.products.map(p => ({ ...p, categoryName: c.name }))
+);
+const featured = allProducts.slice(0, 8);
+---
+<Base>
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <div class="absolute inset-0 bg-gradient-to-br from-ink-900 via-ink-800 to-timber-900"></div>
+      <div class="absolute inset-0 opacity-25 mix-blend-overlay"
+           style="background-image: radial-gradient(rgba(255,255,255,0.4) 1px, transparent 1px); background-size: 24px 24px;"></div>
+    </div>
+    <div class="container-tight py-16 md:py-24 grid md:grid-cols-12 gap-8 items-center text-white">
+      <div class="md:col-span-7">
+        <div class="eyebrow text-timber-200">Independent · Family-run · On Acre Lane</div>
+        <h1 class="mt-3 text-4xl md:text-6xl font-display leading-[1.05] tracking-tight">
+          Real timber, real advice,<br/>
+          <span class="text-accent-500">round the corner in Brixton.</span>
+        </h1>
+        <p class="mt-5 text-lg text-timber-100 max-w-xl">
+          Thousands of products in stock — timber, sheet, fixings, electrical, plumbing,
+          bathrooms. Trade rates for the regulars, an honest welcome for everyone else.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-3">
+          <a href="/trade-account" class="btn-accent">Open a trade account →</a>
+          <a href="/categories" class="btn-ghost !text-white !border-white/30 hover:!bg-white/10">Browse the yard</a>
+        </div>
+        <div class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-timber-200">
+          <span>✓ Open from 7am</span>
+          <span>✓ Click &amp; Collect in 30 minutes</span>
+          <span>✓ Same-day local delivery</span>
+        </div>
+      </div>
+      <div class="md:col-span-5">
+        <div class="card !bg-white/10 backdrop-blur p-5 border-white/15">
+          <div class="eyebrow text-accent-500">Today at the yard</div>
+          <div class="mt-1 font-display text-2xl text-white">{site.notice ? 'Bank holiday notice' : 'Open now'}</div>
+          <p class="mt-2 text-timber-100">{site.notice}</p>
+          <div class="mt-4 grid grid-cols-2 gap-3 text-sm">
+            {site.hours.map((h) => (
+              <div class="bg-black/20 rounded px-3 py-2">
+                <div class="text-timber-300 text-xs">{h.day}</div>
+                <div class="text-white">{h.open}{h.close ? ` – ${h.close}` : ''}</div>
+              </div>
+            ))}
+          </div>
+          <div class="mt-4 pt-4 border-t border-white/10 text-sm text-timber-100">
+            📍 {site.address.line1}, {site.address.city} {site.address.postcode}<br/>
+            📞 <a class="underline" href={`tel:${site.phoneTel}`}>{site.phone}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <section class="bg-white border-y border-ink-900/5">
+    <div class="container-tight py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-sm">
+      <div class="flex items-start gap-3">
+        <span class="text-2xl">🪵</span>
+        <div>
+          <div class="font-semibold">Real timber yard</div>
+          <div class="text-ink-700/70">See it, touch it, take it.</div>
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <span class="text-2xl">🚚</span>
+        <div>
+          <div class="font-semibold">Local delivery</div>
+          <div class="text-ink-700/70">Kerbside, often same-day.</div>
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <span class="text-2xl">📦</span>
+        <div>
+          <div class="font-semibold">Click &amp; Collect</div>
+          <div class="text-ink-700/70">Ready in 30 minutes.</div>
+        </div>
+      </div>
+      <div class="flex items-start gap-3">
+        <span class="text-2xl">🤝</span>
+        <div>
+          <div class="font-semibold">Trade accounts</div>
+          <div class="text-ink-700/70">Apply online, sign on the day.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments -->
+  <section class="container-tight py-14">
+    <div class="flex items-end justify-between gap-4 mb-6">
+      <div>
+        <div class="eyebrow">Departments</div>
+        <h2 class="text-3xl md:text-4xl font-display mt-1">Shop the yard</h2>
+      </div>
+      <a href="/categories" class="text-sm font-semibold underline-offset-4 hover:underline">All departments →</a>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+      {featuredCategories.map((c) => (
+        <CategoryTile name={c.name} slug={c.slug} image={c.image} count={c.products.length} />
+      ))}
+    </div>
+  </section>
+
+  <!-- Trade CTA -->
+  <section class="bg-timber-900 text-timber-100">
+    <div class="container-tight py-14 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <div class="eyebrow text-accent-500">For the trade</div>
+        <h2 class="text-3xl md:text-4xl font-display mt-2 text-white">
+          A trade account in five minutes flat.
+        </h2>
+        <p class="mt-4 text-timber-200 max-w-md">
+          Apply online with your business details — we'll have a credit decision and a
+          counter card ready by the time you come down. No 1990s paper form, no faxing
+          your insurance certificate.
+        </p>
+        <a href="/trade-account" class="btn-accent mt-6">Start your application →</a>
+      </div>
+      <div class="grid gap-4">
+        {[
+          { t: 'Up to 30-day terms', d: 'Subject to credit. Apply once, use it forever.' },
+          { t: 'Trade pricing on every order', d: 'See your prices online and at the counter — same number.' },
+          { t: 'Multiple sites? Add your team', d: 'Authorise foremen to pick up on your account.' },
+        ].map((x) => (
+          <div class="bg-white/5 border border-white/10 rounded-xl p-4">
+            <div class="font-semibold text-white">{x.t}</div>
+            <div class="text-sm text-timber-200 mt-1">{x.d}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured products -->
+  <section class="container-tight py-14">
+    <div class="flex items-end justify-between gap-4 mb-6">
+      <div>
+        <div class="eyebrow">Yard favourites</div>
+        <h2 class="text-3xl md:text-4xl font-display mt-1">In stock today</h2>
+      </div>
+      <a href="/categories" class="text-sm font-semibold underline-offset-4 hover:underline">Browse all →</a>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+      {featured.map((p) => (
+        <ProductCard
+          name={p.name}
+          slug={p.slug}
+          category={p.category}
+          image={p.localImage}
+          price={p.price || undefined} />
+      ))}
+    </div>
+  </section>
+
+  <!-- Visit us / map -->
+  <section class="container-tight pb-20">
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card overflow-hidden">
+        <iframe
+          src={site.mapEmbed}
+          width="100%"
+          height="100%"
+          style="border:0; min-height: 360px;"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Map to Acrelane Timber, 47-55 Acre Lane, London SW2 5TN">
+        </iframe>
+      </div>
+      <div class="card p-7 md:p-10 bg-white flex flex-col">
+        <div class="eyebrow">Come to the yard</div>
+        <h2 class="text-3xl font-display mt-2">{site.address.line1}</h2>
+        <p class="text-ink-700/80 mt-1">{site.address.city} {site.address.postcode}</p>
+        <p class="mt-5 text-ink-700">
+          We're a five-minute walk from Brixton tube. Loading bay at the front, plenty of
+          space for a van. If we haven't got it, we'll tell you who has.
+        </p>
+        <dl class="mt-6 grid grid-cols-2 gap-y-3 text-sm">
+          <dt class="text-ink-700/70">Phone</dt>
+          <dd><a class="underline-offset-4 hover:underline" href={`tel:${site.phoneTel}`}>{site.phone}</a></dd>
+          <dt class="text-ink-700/70">Email</dt>
+          <dd><a class="underline-offset-4 hover:underline" href={`mailto:${site.email}`}>{site.email}</a></dd>
+          <dt class="text-ink-700/70">what3words</dt>
+          <dd class="font-mono">{site.whatThreeWords}</dd>
+        </dl>
+        <div class="mt-auto pt-6 flex gap-3">
+          <a href="/contact" class="btn-primary">Contact us</a>
+          <a href="https://www.google.com/maps/dir/?api=1&destination=47-55+Acre+Lane+London+SW2+5TN" target="_blank" rel="noopener" class="btn-ghost">Directions ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

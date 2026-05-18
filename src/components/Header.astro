@@ -1,0 +1,75 @@
+---
+import { site } from '@/data/site';
+import catalogue from '@/data/catalogue.json';
+
+const topCategories = catalogue.categories.slice(0, 8);
+---
+<header class="bg-ink-900 text-timber-50 sticky top-0 z-40">
+  <div class="bg-accent-500 text-ink-900 text-sm">
+    <div class="container-tight py-2 flex flex-wrap items-center justify-between gap-2">
+      <span class="font-medium">⚠ {site.notice}</span>
+      <span class="hidden sm:inline">
+        Trade counter open now · <a href={`tel:${site.phoneTel}`} class="underline underline-offset-2 font-semibold">{site.phone}</a>
+      </span>
+    </div>
+  </div>
+
+  <div class="container-tight py-4 flex items-center gap-6">
+    <a href="/" class="flex items-center gap-3 group" aria-label="Acrelane Timber home">
+      <div class="bg-timber-50 rounded p-2 group-hover:scale-[1.02] transition">
+        <img src="/images/brand/logo.jpeg" alt="Acrelane Timber" class="h-10 w-auto object-contain" />
+      </div>
+      <span class="hidden md:flex flex-col leading-tight">
+        <span class="font-display text-lg">Acrelane Timber</span>
+        <span class="text-xs text-timber-200">Brixton · est. on Acre Lane</span>
+      </span>
+    </a>
+
+    <form action="/search" method="get" class="hidden md:flex flex-1 max-w-xl" role="search">
+      <label for="q" class="sr-only">Search the yard</label>
+      <input
+        id="q"
+        name="q"
+        type="search"
+        placeholder="Search timber, fixings, VELUX, cables…"
+        class="flex-1 rounded-l-md bg-timber-50 text-ink-900 px-4 py-2.5 placeholder:text-ink-700/60 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+      <button class="bg-accent-500 text-ink-900 px-5 rounded-r-md font-semibold hover:bg-accent-600 hover:text-white transition">Search</button>
+    </form>
+
+    <nav class="ml-auto flex items-center gap-2 sm:gap-4 text-sm">
+      <a href="/trade-account" class="hidden sm:inline-flex btn-accent !py-2 !px-4">Open a trade account</a>
+      <a href="/click-and-collect" class="hidden lg:inline text-timber-100 hover:text-white">Click &amp; Collect</a>
+      <a href="/account" class="text-timber-100 hover:text-white" aria-label="Account">Account</a>
+      <a href="/basket" class="inline-flex items-center gap-1 text-timber-100 hover:text-white" aria-label="Basket">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span>0</span>
+      </a>
+    </nav>
+  </div>
+
+  <nav class="border-t border-white/10 hidden lg:block">
+    <div class="container-tight">
+      <ul class="flex items-center gap-1 -mx-3 text-[0.92rem]">
+        {topCategories.map((c) => (
+          <li>
+            <a href={`/category/${c.slug}`} class="block px-3 py-3 hover:bg-white/5 text-timber-100">
+              {c.name}
+            </a>
+          </li>
+        ))}
+        <li class="ml-auto">
+          <a href="/categories" class="block px-3 py-3 hover:bg-white/5 text-timber-100">All departments →</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Mobile search bar -->
+  <form action="/search" method="get" class="md:hidden border-t border-white/10 bg-ink-900" role="search">
+    <div class="container-tight py-3 flex">
+      <input name="q" type="search" placeholder="Search the yard…"
+        class="flex-1 rounded-l-md bg-timber-50 text-ink-900 px-4 py-2 placeholder:text-ink-700/60 focus:outline-none focus:ring-2 focus:ring-accent-500" />
+      <button class="bg-accent-500 text-ink-900 px-4 rounded-r-md font-semibold">Go</button>
+    </div>
+  </form>
+</header>
